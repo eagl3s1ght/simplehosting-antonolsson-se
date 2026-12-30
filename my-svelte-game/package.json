@@ -53,7 +53,7 @@
 	},
 	"dependencies": {
 		"@threlte/core": "^8.2.1",
-		"firebase": "^12.5.0",
+		"firebase": "^13.5.1",
 		"svelte-flag-icons": "^3.0.0",
 		"unique-names-generator": "^4.7.1"
 	}
